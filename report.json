@@ -1,0 +1,66 @@
+{
+  "scenario_name": "healthy",
+  "mode": "simulation",
+  "target_roas": 2.0,
+  "funnel": {
+    "impressions": 500000.0,
+    "ctr": 0.024,
+    "clicks": 12000.0,
+    "conversion_rate": 0.042,
+    "orders": 504.00000000000006
+  },
+  "observed": null,
+  "economics": {
+    "revenue": 932400.0000000001,
+    "cost": 216000.0,
+    "roas": 4.316666666666667
+  },
+  "current_cpc": 18,
+  "sensitivity": {
+    "row_labels": [
+      "0.7x",
+      "1x",
+      "1.3x"
+    ],
+    "column_labels": [
+      "14.40",
+      "18",
+      "21.60"
+    ],
+    "rows": [
+      [
+        3.777083333333333,
+        3.0216666666666665,
+        2.5180555555555557
+      ],
+      [
+        5.395833333333334,
+        4.316666666666667,
+        3.597222222222223
+      ],
+      [
+        7.014583333333333,
+        5.611666666666666,
+        4.67638888888889
+      ]
+    ]
+  },
+  "break_even_cpc": 38.85,
+  "recommendation": {
+    "status": "ON_TRACK",
+    "recommendation": "Scale cautiously",
+    "explanation": [
+      "Current ROAS meets or exceeds target; you have headroom to grow spend.",
+      "Scale incrementally and monitor CVR and AOV to avoid efficiency drop."
+    ],
+    "suggested_next_levers": [
+      "Improve CTR for scale",
+      "Increase budget within ROAS guardrails",
+      "Test new audiences or creatives"
+    ],
+    "guardrails": [
+      "Avoid scaling bids if CVR is trending down",
+      "Watch spend cap and daily budget"
+    ]
+  }
+}

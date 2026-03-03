@@ -1,0 +1,33 @@
+============================================================
+SCENARIO SUMMARY
+============================================================
+  Scenario: inefficient
+  Mode:     observed
+  Target ROAS: 2.0
+
+OBSERVED INPUTS
+----------------------------------------
+  Clicks: 10,000  Orders: 180
+  AOV:    1,200  Spend: 150,000
+
+ECONOMICS
+----------------------------------------
+  Revenue:  216,000.00
+  Cost:     150,000.00
+  ROAS:     1.44
+
+TARGET ROAS & BREAK-EVEN CPC
+----------------------------------------
+  Target ROAS:   2.0
+  Break-even CPC: 10.80
+  Current CPC:   15.00
+
+RECOMMENDATION
+----------------------------------------
+  Status: OFF_TRACK
+  Action: Reduce bids / pause
+  Explanation:
+    - ROAS is below target; reduce CPC or pause underperforming segments.
+    - Focus on conversion and AOV before scaling; use break-even CPC as ceiling.
+  Next levers: Reduce CPC, Improve CVR, Increase AOV, Pause low-ROAS campaigns or placements
+  Guardrails: Avoid scaling bids if CVR is trending down; Watch spend cap; Do not bid above break-even CPC until efficiency improves

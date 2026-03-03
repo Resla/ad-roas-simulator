@@ -1,0 +1,28 @@
+{
+  "healthy": {
+    "mode": "simulation",
+    "impressions": 500000,
+    "ctr": 0.024,
+    "conversion_rate": 0.042,
+    "aov": 1850,
+    "cpc": 18,
+    "target_roas": 2.0
+  },
+  "borderline": {
+    "mode": "simulation",
+    "impressions": 400000,
+    "ctr": 0.022,
+    "conversion_rate": 0.028,
+    "aov": 1600,
+    "cpc": 24,
+    "target_roas": 2.0
+  },
+  "inefficient": {
+    "mode": "observed",
+    "clicks": 10000,
+    "orders": 180,
+    "aov": 1200,
+    "spend": 150000,
+    "target_roas": 2.0
+  }
+}
